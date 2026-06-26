@@ -1,0 +1,95 @@
+{
+  "guides": [
+    {
+      "name": "clay-inspiration",
+      "tokens": {
+        "colors": {
+          "primary": "#000000",
+          "on-primary": "#ffffff",
+          "accent": "#3859f9",
+          "accent-strong": "#0382f7",
+          "on-surface": "#000000",
+          "on-surface-secondary": "#55534e",
+          "on-surface-muted": "#85817a",
+          "surface": "#fefdfb",
+          "surface-card": "#ffffff",
+          "surface-subtle": "#f4f3f0",
+          "surface-oat-300": "#eee9df",
+          "hairline": "#e6e8ec",
+          "border-dark": "#302f2c",
+          "dragonfruit": "#cc089e",
+          "blueberry": "#3859f9",
+          "matcha": "#078a52",
+          "matcha-deep": "#03331d",
+          "lemon": "#fcbe11",
+          "tangerine": "#fa6900",
+          "ube": "#7934f0",
+          "lime": "#cbd810",
+          "slushie": "#3bd3fd",
+          "blueberry-900": "#002f67",
+          "pomegranate": "#e94d68",
+          "on-inverse": "#fefdfb"
+        },
+        "typography": {
+          "h0": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "80px",
+            "url": ""
+          },
+          "h1": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "60px",
+            "url": ""
+          },
+          "h2": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "44px",
+            "url": ""
+          },
+          "h3": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "32px",
+            "url": ""
+          },
+          "paragraph-large": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "20px",
+            "url": ""
+          },
+          "paragraph": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "16px",
+            "url": ""
+          },
+          "paragraph-small": {
+            "family": "Roobertvf, Arial, sans-serif",
+            "size": "14px",
+            "url": ""
+          },
+          "eyebrow": {
+            "family": "\"Roobert mono\", Arial, sans-serif",
+            "size": "13px",
+            "url": ""
+          }
+        },
+        "spacing": {
+          "base": "16px",
+          "section-padding": "96px",
+          "container-max": "1440px"
+        },
+        "radius": {
+          "xs": "8px",
+          "sm": "12px",
+          "md": "24px",
+          "lg": "32px",
+          "xl": "40px",
+          "full": "9999px"
+        }
+      },
+      "designInstructions": "## Token Instructions\n\n- `primary` (#000000) → true black for both ink and primary buttons; buttons are black with white labels and a trailing arrow\n- `accent` (Blueberry #3859f9) → the electric-blue voltage; reserve for inline highlight words inside black headlines and stat call-out numbers, never body text\n- `accent-strong` (#0382f7) → link blue, slightly brighter\n- `surface` (#fefdfb) → warm off-white \"oat\" page; `surface-subtle` (#f4f3f0) and #eee9df for deeper panels\n- candy palette (dragonfruit/blueberry/matcha/lemon/tangerine/ube/lime/slushie/etc.) → full saturated card fills and illustrations only — one saturated fill per block, never text or button colors\n- `matcha-deep` (#03331d) → small dark-green stat-chip tiles (\"4h/week\", \"100%\")\n- `border-dark` (#302f2c) → the 1px dark outline-button border\n- typography → set hero headlines in Roobert bold and very tight (weight ≥575, ~-0.04em); use Roobert Mono uppercase for eyebrows/kickers\n- `radius.xs` (8px) → buttons, inputs, chips; `radius.xl` (40px) → big color cards — keep corners generously rounded throughout, never squared\n- `card-quote` → bright candy fill carries BLACK ink (not white) for contrast\n- motion → playfulness comes from 3D clay-stone props and color, not bouncy easing; transitions stay smooth and quick\n\n# Clay\n\n**clay-design — version alpha**\n\nSurfaces studied via Playwright (clay.com home): computed styles + `:root` custom properties. Clay exposes an enormous Webflow/\"loam\" + \"terra\" token system — a full candy swatch ramp (blueberry, dragonfruit, matcha, lemon, tangerine, ube, slushie, lime, pomegranate), Roobert type tokens, and rounded radius scales — so values here are high-confidence extractions.\n\n## Overview\n\nClay's canvas is **playful but confident**. The page sits on a warm off-white **\"oat\" `{colors.surface}` (#fefdfb)** with **true-black ink**, and the type is **Roobert** (variable `Roobertvf`), a friendly geometric grotesque pushed **bold and very tight** at hero scale — the headline \"Go to market with unique data…\" runs **80px / weight 600 / -0.04em tracking**, almost touching. Eyebrows switch to **Roobert Mono**, uppercase. The brand voltage is **electric \"Blueberry\" blue `{colors.accent}` #3859f9**, used for inline **highlight words** (\"iterable workflows\") and big **stat call-outs** (>2x, 3x, 3M+). Around that sits a **full candy palette** — dragonfruit magenta, matcha green, lemon, tangerine, ube purple, slushie cyan — that fills **large saturated rounded cards** (feature blocks and rotating testimonial cards), giving the page its energy. Actions are **solid-black soft-cornered buttons with a trailing \"→\"**. Geometry is **generously rounded** (8px buttons up to 40px on big cards). The signature device is the **3D clay-stone illustrations** (stacked balancing stones, a clay toolbox) that literalize the brand name.\n\n## Colors\n\n- **Ink & action black — `{colors.primary}` #000.** Clay uses **true black** for text and for primary buttons (unlike BMW/Claude's warm near-blacks). Buttons are black with white labels and a trailing arrow.\n- **Blueberry — `{colors.accent}` #3859f9.** The electric-blue voltage. Reserved for **inline highlight words** inside black headlines and for **stat numbers** in light call-out cards. Link blue leans slightly brighter (`{colors.accent-strong}` #0382f7).\n- **Oat surfaces.** Page `{colors.surface}` #fefdfb, panels `{colors.surface-subtle}` #f4f3f0, deeper #eee9df. Muted copy uses oat-800 `{colors.on-surface-secondary}` #55534e and oat-700 #85817a.\n- **Candy palette (the personality).** Saturated, used as **full card fills**: dragonfruit #cc089e (magenta \"AI Formatting\"), blueberry #3859f9 (blue \"AI Conditional Logic\"), matcha #078a52 (green \"Destinations\"); testimonial cards cycle lime #cbd810, tangerine #fa6900, blueberry, slushie #3bd3fd. Supporting hues: ube #7934f0, lemon #fcbe11, pomegranate #e94d68, deep navy #002f67. Discipline: these are **block fills and illustrations**, not text or button colors.\n- **Stat chips.** Small dark-green `{colors.matcha-deep}` #03331d tiles (\"4h/week\", \"100+\", \"100%\") inside case-study panels.\n- **Hairlines.** #e6e8ec for light rules; #302f2c for the dark outline-button border.\n\n## Typography\n\n- **Roobert** (`Roobertvf`, variable) — headings **and** body. Closest open-source substitute: **Plus Jakarta Sans** or **Hanken Grotesk** (geometric, friendly, slightly rounded terminals). The signature is **tight negative tracking** (-0.02 to -0.04em) and **heavy weights at display sizes**.\n- **Roobert Mono** — uppercase eyebrows/section kickers. OSS sub: **Space Mono** / **IBM Plex Mono**.\n- **Canela Web** (serif) — rare editorial accent. OSS sub: **Playfair Display**.\n\n| Token | Size | Weight | Line-height | Tracking | Usage |\n|---|---|---|---|---|---|\n| h0 | 80px | 600 | 1.0 | -0.04em | Hero headline |\n| h1 | 60px | 575 | 1.0 | -0.04em | Big section heads |\n| h2 | 44px | 500 | 1.1 | -0.03em | Section heads (\"Cut costs…\") |\n| h3 | 32px | 600 | 1.1 | -0.02em | Card titles (on color blocks) |\n| paragraph-large | 20px | 400 | 1.25 | 0 | Lead paragraphs |\n| paragraph | 16px | 400 | 1.4 | 0 | Base body |\n| paragraph-small | 14px | 500 | 1.4 | 0 | Dense copy, captions |\n| eyebrow (mono) | 13px | 500 | 1.2 | UPPER | \"AI FORMATTING\", \"DESTINATIONS\" |\n\n## Layout\n\nBase unit 16px; container max ~1440px (90rem) with a clamped **section padding of 3–6rem**. The dominant primitive is the **two-column feature row** (big saturated card on one side, eyebrow + heading + bulleted copy + a call-out stat card on the other), repeated down the page. Other primitives: a **2×2 grid of color-blocked cards**, a **horizontally-scrolling testimonial carousel** of bright cards with avatar + name + role, and a trust-logo wall flanked by 3D clay props. Whitespace is ample and the rhythm is lively rather than minimal.\n\n## Elevation & Depth\n\nMostly **flat color-blocking** — depth comes from **saturated card fills** and the **3D rendered clay illustrations**, not shadows. Light chips (\"CRM enrichment…\") carry a faint resting shadow; large cards have an inner darker rounded panel (a tonal inset) rather than a drop shadow. No gradients on text.\n\n## Shapes\n\n**Generously rounded.** Radius vocabulary: `{rounded.xs}` 8px (buttons, inputs, chips inner), `{rounded.sm}` 12px, `{rounded.md}` 24px, `{rounded.lg}` 32px, `{rounded.xl}` 40px for the big color cards, and `{rounded.full}` for avatars/round props. The soft corners pair with Roobert's rounded terminals and the clay-stone motif for a tactile, approachable feel.\n\n## Components\n\n- **Primary button `{components.button-primary}`** — solid black, white label, ~8px radius, **trailing → arrow**, padding 0.7em×1em (\"Start building for free\").\n- **Secondary button `{components.button-secondary}`** — transparent with a 1px dark (#302f2c) border, black label, trailing arrow (\"Get a demo\", \"Contact us\", \"Security at Clay\").\n- **Feature card `{components.card-feature}`** — full-bleed saturated fill (magenta/blue/green), white text, ~40px radius, mono eyebrow + h3 title + body, with an inner tonal panel for media.\n- **Quote card `{components.card-quote}`** — bright candy fill (lime/orange/blue/cyan), **black ink**, ~32px radius, big quote + dashed divider + avatar/name/role.\n- **Use-case chip `{components.chip}`** — white rounded pill with soft shadow, listed in a column (\"TAM sourcing & territory planning\").\n- **Stat chip `{components.stat-chip}`** — small dark-green tile with white metric (\"4h/week\", \"100%\").\n- **Input `{components.input}`** — white, light hairline border, 8px radius, Roobert.\n\n## Motion\n\nSmooth scroll-reveals and a **hovering/parallaxing 3D clay-illustration** personality (balancing stones, toolbox). Carousels advance via prev/next arrow buttons. The playfulness comes from the **props and color**, not from bouncy easing; transitions stay smooth and quick.\n\n## Iconography\n\nThin **outline monoline** icons; the **arrow-right \"→\"** is the recurring affordance attached to virtually every button and link. Brand/partner logos appear full-color in the trust wall. Stroke ~1.75px, 16/24px.\n\n## Do's and Don'ts\n\n- **Do** set hero headlines in Roobert **bold and tight** (weight ≥575, ~-0.04em), nearly kissing letters.\n- **Do** use true black `{colors.primary}` for ink and primary buttons, always with a trailing \"→\".\n- **Do** reserve Blueberry #3859f9 for **highlight words** and **stat numbers**, not body text.\n- **Do** color-block whole feature/quote cards with the candy palette and keep their corners large (32–40px).\n- **Do** lean on the 3D clay-stone illustrations for warmth and brand recall.\n- **Do** use Roobert Mono uppercase for eyebrows/kickers.\n- **Don't** tint long-form body copy with candy colors — saturated hues are card fills.\n- **Don't** square off the corners; Clay is soft and rounded throughout.\n- **Don't** make buttons blue or colored — action is black.\n- **Don't** let multiple candy hues fight in one card; one saturated fill per block.\n\n## Known Gaps\n\n- Clay ships dozens of overlapping `loam`/`terra` swatch tokens; this spec consolidates the **in-use** brand hues seen on the home page (some archived/legacy swatches were omitted).\n- Exact weight axis values for `Roobertvf` beyond the observed 500/575/600 are not enumerated.",
+      "id": "style_ab04e1b18d85",
+      "created": "2026-06-24T06:48:26.237Z",
+      "modified": "2026-06-24T06:48:26.237Z"
+    }
+  ]
+}

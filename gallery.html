@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Nature Trust</title>
+  <meta name="description" content="Nature Trust image gallery and video gallery.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://naturetrust.org.in/">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/img/cropped-nature-logo-Copy.png">
+</head>
+<body>
+<div id="nt-header"></div>
+<section class="page-hero" style="background-image:url('assets/img/imageGallay-copy.jpg')">
+  <div class="wrap">
+    <div class="hero-content">
+      <span class="eyebrow">Gallery</span>
+      <h1>Gallery</h1>
+      <p class="lead">Image Gallery and Video Gallery</p>
+      
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="mb-24"><h2>Image Gallery</h2><div class="rule"></div></div>
+    <div class="mt-36">
+      <!-- Category Filter Chips -->
+      <div class="gallery-filters" id="gallery-filters"></div>
+      
+      <!-- Image Gallery Grid -->
+      <div class="gallery-grid" id="dynamic-gallery-grid"></div>
+
+      <!-- Pagination Controls -->
+      <div class="pagination" id="gallery-pagination"></div>
+
+      <!-- Upgraded Lightbox Dialog Viewer -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button id="lightbox-close" type="button" aria-label="Close image viewer"></button>
+        <button id="lightbox-prev" class="lightbox-nav-btn" type="button" aria-label="Previous image">&lt;</button>
+        <button id="lightbox-next" class="lightbox-nav-btn" type="button" aria-label="Next image">&gt;</button>
+        <img id="lightbox-image" alt="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section band">
+  <div class="wrap">
+    <div class="mb-24"><h2>Video Gallery</h2><div class="rule"></div></div>
+    <div class="grid-2" id="video-gallery"><div><figure class="media-card aspect-wide"><img src="assets/img/videoGallary-copy.jpg" alt="Video Gallery" loading="lazy"><figcaption class="caption">Video Gallery</figcaption></figure></div><div><p class="lead">These videos show how your support makes a difference. Watch our programs in action as we provide essential care, education, and life support to every one in need—turning generosity into real impact.</p></div></div>
+  </div>
+</section>
+<div id="nt-footer"></div>
+<script src="js/header.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!-- SHARED FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="https://naturetrust.org.in/wp-content/uploads/2025/12/cropped-nature-logo2.jpeg.png" alt="Nature Trust Logo"/>
+        <p>Nature Trust is a registered NGO committed to uplifting persons with disabilities, the elderly, marginalised women, and children through holistic programs in Tamil Nadu, India.</p>
+        <div class="footer-reg-badges">
+          <span class="reg-badge"><span class="dot">●</span> FCRA 075860023</span>
+          <span class="reg-badge"><span class="dot">●</span> 80G Certified</span>
+          <span class="reg-badge"><span class="dot">●</span> 12A Registered</span>
+          <span class="reg-badge"><span class="dot">●</span> CSR00064025</span>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Quick Links</h5><ul><li><a href="about.html">About Nature Trust</a></li><li><a href="programs.html">Programs &amp; Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="annadhanam.html">Annadhanam</a></li></ul></div>
+      <div class="footer-col"><h5>Our Programs</h5><ul><li><a href="program-disability.html">Disability Welfare</a></li><li><a href="program-elderly.html">Elderly Support</a></li><li><a href="program-women.html">Women Empowerment</a></li><li><a href="program-farming.html">Organic Farming</a></li><li><a href="program-education.html">Quality Education</a></li></ul></div>
+      <div class="footer-col"><h5>Contact Us</h5><div class="footer-contact-item"><span class="fi">📍</span><span>2/104, Sedar Street, Thanneerpalli Post, Kulithalai Taluk, Karur — 639 107</span></div><div class="footer-contact-item"><span class="fi">📞</span><span>+91 88256 08023</span></div><a href="donate.html" class="btn btn-donate-lg mt-4" style="font-size:.85rem;padding:12px 24px;">❤ Donate Now</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Nature Trust. All Rights Reserved.</p><p>Trust No. 138/B4-2010 · PAN: AACTN6480D</p></div>
+  </div>
+</footer>
